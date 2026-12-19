@@ -18,5 +18,5 @@ class QueryRequest(BaseModel):
 
 @app.post("/query")
 def get_res(request: QueryRequest):
-    results = collection.query(query_texts=[request.query], n_results=10)
+    results = collection.query(query_texts=[request.query], n_results=5)
     return {"chunks": results["documents"][0], "metadatas": results["metadatas"][0]}

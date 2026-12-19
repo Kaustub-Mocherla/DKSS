@@ -7,7 +7,7 @@ import streamlit as st
 
 
 st.set_page_config(
-    page_title="DRAG",
+    page_title="DKSS",
     page_icon="D",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -164,7 +164,7 @@ st.markdown(
 st.markdown(
     """
     <div class="hero">
-        <h1>DRAG</h1>
+        <h1>DKSS</h1>
         <p>Distributed Retrieval-Augmented Generation for fast, source-aware knowledge search.</p>
     </div>
     """,

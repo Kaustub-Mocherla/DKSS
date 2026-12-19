@@ -31,7 +31,7 @@ def search(request: QueryRequest):
 
     sources = list(set(m.get("source", "") for m in all_metadatas if m))
 
-    context = "\n\n".join(all_chunks[:5])
+    context = "\n\n".join(all_chunks[:10])
 
     prompt = f"""Answer the question using ONLY the context below. If the answer is not in the context, say "I don't have enough information".
 
